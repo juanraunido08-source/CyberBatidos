@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cyberbatidos | Sabor Tropical & Código</title>
+<style>
+:root{--bg:#fffbeb;--card:#fff;--tx:#1e293b;--mut:#475569;--gr:#059669;--gd:#065f46;--or:#f59e0b;--soft:#f0fdf4;--yel:#fef3c7;--line:#cbd5e1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a14;--card:#16241c;--tx:#e8f1ec;--mut:#a9bdb2;--gd:#6ee7b7;--soft:#1b2f24;--yel:#3a3216;--line:#3b4f44}}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:var(--bg);color:var(--tx);min-height:100vh;padding-bottom:40px}
+header{background:linear-gradient(135deg,#059669,#10b981 50%,#f59e0b);color:#fff;text-align:center;padding:26px 16px}
+header h1{font-size:2rem}header p{margin-top:6px;font-weight:500}
+nav{display:flex;justify-content:center;background:var(--card);position:sticky;top:env(safe-area-inset-top,0px);z-index:5;box-shadow:0 2px 8px #0002}
+nav button{flex:1;max-width:300px;padding:15px;border:0;background:var(--card);font-size:1rem;font-weight:700;color:var(--mut);cursor:pointer;border-bottom:4px solid transparent}
+nav button.on{color:var(--gr);border-bottom-color:var(--or)}
+main{max-width:960px;margin:0 auto;padding:20px 16px}
+.hide{display:none!important}
+.ban{background:linear-gradient(to right,#dcfce7,#fef3c7);border-left:6px solid var(--gr);padding:18px;border-radius:12px;margin-bottom:20px;color:#1e293b}
+.ban h2{color:#065f46;font-size:1.25rem;margin-bottom:6px}
+h3.t{color:var(--gd);font-size:1.2rem;margin:22px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.c{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 4px 10px #0001}
+.c h4{font-size:1.1rem;margin-bottom:8px}
+.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.bd{font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:20px;background:var(--yel);color:#b45309}
+.c p{font-size:.92rem;color:var(--mut);line-height:1.4;margin-bottom:8px}
+.k{background:var(--soft);padding:8px;border-radius:8px;color:var(--gd)!important;font-size:.85rem!important}
+.m{border-top:5px solid #f59e0b}.p{border-top:5px solid #10b981}.f{border-top:5px solid #f43f5e}
+.box{max-width:600px;margin:0 auto 20px;background:var(--card);padding:20px;border-radius:16px;box-shadow:0 4px 12px #0001;text-align:center}
+.row{display:flex;justify-content:space-between;margin-bottom:10px;font-size:.95rem;text-align:left}
+.bar{height:18px;background:var(--yel);border-radius:10px;overflow:hidden}
+.bar div{height:100%;width:0;background:linear-gradient(90deg,#10b981,#f59e0b);transition:width .4s}
+.win{margin-top:12px;padding:12px;background:#dcfce7;border:2px solid #10b981;color:#065f46;font-weight:700;border-radius:10px}
+.ig{display:flex;gap:10px;margin:14px 0 8px}
+.ig input{flex:1;min-width:0;padding:12px;border:2px solid var(--line);border-radius:10px;font-size:1rem;text-align:center;text-transform:uppercase;font-weight:700;background:var(--card);color:var(--tx)}
+.btn{background:linear-gradient(135deg,#059669,#10b981);color:#fff;border:0;padding:12px 18px;border-radius:10px;font-weight:700;font-size:1rem;cursor:pointer}
+.btn.s{background:var(--line);color:var(--tx);font-size:.8rem;padding:8px 12px}
+.err{color:#dc2626;font-weight:600;font-size:.9rem;min-height:20px}
+.note{font-size:.8rem;color:var(--mut);margin-top:8px}
+.hint{background:var(--soft);border:1px dashed #10b981;padding:12px;border-radius:10px;margin:14px 0;text-align:left}
+.hint b{font-size:.8rem;color:var(--gr);text-transform:uppercase}
+#pal{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:20px 0}
+.l{width:34px;height:42px;border-bottom:4px solid var(--gr);font-size:1.5rem;font-weight:800;color:var(--gd);display:flex;align-items:center;justify-content:center}
+#tec{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+@media(min-width:500px){#tec{grid-template-columns:repeat(9,1fr);gap:8px}}
+.k2{padding:12px 4px;background:var(--yel);border:1px solid #fcd34d;border-radius:8px;font-weight:700;color:#92400e;cursor:pointer}
+.k2:disabled{opacity:.45;cursor:not-allowed}.k2.ok{background:#10b981;color:#fff}.k2.no{background:#fecaca;color:#991b1b}
+#qr{display:inline-block;background:#fff;padding:10px;border-radius:10px;margin-top:10px}
+</style>
+</head>
+<body>
+<header><h1>🌴 Cyberbatidos 🍍</h1><p>Fruta real • Energía natural • Sin azúcares añadidos</p></header>
+<nav><button id="t1" class="on">🥭 Menú y Frutas</button><button id="t2">💻 Juega y Gana</button></nav>
+
+<main id="s1">
+<section class="ban"><h2>¡Bienvenido a la experiencia Cyberbatidos!</h2><p>Cada vaso está hecho con fruta tropical fresca. Escanea, aprende y acumula puntos para tu batido gratis.</p></section>
+<h3 class="t">🍹 Nuestro Mini Menú (3 Sabores)</h3>
+<div class="grid">
+<div class="c m"><div class="hd"><h4>💪 Cyberstrong</h4><span class="bd">Energía</span></div><p>Mango, piña, miel y agua.</p><p class="k"><b>Ideal para:</b> Recargar fuerzas y ganar masa muscular de forma limpia.</p></div>
+<div class="c p"><div class="hd"><h4>🌿 Cybfit</h4><span class="bd" style="background:#d1fae5;color:#047857">Refrescante</span></div><p>Kiwi, manzana verde, miel y agua.</p><p class="k"><b>Ideal para:</b> Digestión ligera, hidratación y frescura total.</p></div>
+<div class="c f"><div class="hd"><h4>🍓 Cyberblin</h4><span class="bd" style="background:#ffe4e6;color:#be123c">Antioxidante</span></div><p>Fresa, arándanos, miel y leche.</p><p class="k"><b>Ideal para:</b> Proteger tus defensas y disfrutar un sabor dulce natural.</p></div>
+</div>
+<h3 class="t">🍍 Poder de Nuestras Frutas Tropicales</h3>
+<div class="grid">
+<div class="c"><h4 style="color:#d97706">🥭 Mango</h4><p>Fuente natural de vitamina B6. Evita calambres y aporta energía inmediata sin azúcar refinada.</p></div>
+<div class="c"><h4 style="color:#d97706">🍍 Piña</h4><p>Rica en bromelina y vitamina C. Ayuda a desinflamar, mejorar la digestión y fortalecer el sistema inmune.</p></div>
+<div class="c"><h4 style="color:#d97706">🍓 Frutos rojos</h4><p>Cargados de antioxidantes que cuidan tu corazón y mantienen tu mente enfocada.</p></div>
+</div>
+
+<h3 class="t">🎯 Misión y Visión</h3>
+<div class="grid">
+<div class="c m"><h4>🎯 Nuestra Misión</h4><p>Ofrecer batidos de fruta real, nutritivos y sin azúcares añadidos, preparados al momento, para que nuestros clientes disfruten un sabor tropical y cuiden su energía y su salud en cada vaso.</p></div>
+<div class="c p"><h4>🔭 Nuestra Visión</h4><p>Ser la marca de batidos saludables más querida de la región, reconocida por unir fruta natural, tecnología y diversión en una experiencia que los clientes quieran repetir.</p></div>
+</div>
+
+<h3 class="t">⭐ ¿Por qué elegirnos?</h3>
+<div class="grid">
+<div class="c"><h4 style="color:#d97706">🥭 Fruta real</h4><p>Cada batido se prepara con fruta fresca, sin saborizantes artificiales.</p></div>
+<div class="c"><h4 style="color:#d97706">🍯 Sin azúcares añadidos</h4><p>El dulzor viene de la fruta y la miel, nada de azúcar refinada.</p></div>
+<div class="c"><h4 style="color:#d97706">⚡ Energía natural</h4><p>Nutrientes que te recargan sin bajones de energía.</p></div>
+<div class="c"><h4 style="color:#d97706">🎮 Cada vaso es un juego</h4><p>Escanea, juega y acumula puntos para ganar un batido gratis.</p></div>
+</div>
+
+<h3 class="t">🚀 ¿Cómo funciona?</h3>
+<div class="grid">
+<div class="c"><h4>1️⃣ Escanea</h4><p>Escanea el código QR de tu vaso con la cámara de tu celular.</p></div>
+<div class="c"><h4>2️⃣ Juega</h4><p>Adivina la palabra de programación antes de quedarte sin vidas.</p></div>
+<div class="c"><h4>3️⃣ Gana</h4><p>Cada victoria suma 100 puntos. Con 1000 puntos, tu batido es gratis.</p></div>
+</div>
+</main>
+
+<main id="s2" class="hide">
+<div class="box">
+<div class="row"><span>Tus puntos: <b id="pt">0</b> / 1000</span><b id="falta" style="color:#d97706"></b></div>
+<div class="bar"><div id="br"></div></div>
+<p id="premio" class="win hide">🎉 ¡FELICIDADES! Llegaste a 1000 puntos. Muestra esta pantalla en caja para reclamar tu Cyberbatido GRATIS.</p>
+<button id="canje" class="btn hide" style="margin-top:12px;width:100%">Canjear batido gratis</button>
+</div>
+
+<div id="cod" class="box">
+<h3 style="color:var(--gd)">🎟️ ¡Escaneaste tu QR, a jugar!</h3>
+<p style="margin-top:6px">Cada victoria suma <b>100 puntos</b>. 10 victorias = 1 batido gratis.</p>
+<button id="val" class="btn" style="margin:14px 0 8px;width:100%">🎮 Jugar ahora</button>
+<p id="msg" class="err"></p>
+<button id="reset" class="btn s" style="margin-top:10px">Reiniciar demo</button>
+</div>
+
+<div id="jg" class="box hide">
+<div class="row" style="background:var(--yel);padding:10px 14px;border-radius:10px"><span>Vidas: <b id="vd"></b></span><span>Premio: <b>+100 pts</b></span></div>
+<div class="hint"><b>💡 Pista de programación</b><p id="pista" style="margin-top:4px"></p></div>
+<div id="pal"></div>
+<div id="tec"></div>
+</div>
+
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+function rd(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}}
+function wr(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+let mem={pts:0,used:[]};
+let pts=Number(rd('cyb_pts',0))||0;let used=rd('cyb_used',[]);if(!Array.isArray(used))used=[];
+function tab(n){$('s1').classList.toggle('hide',n!==1);$('s2').classList.toggle('hide',n!==2);$('t1').classList.toggle('on',n===1);$('t2').classList.toggle('on',n===2)}
+$('t1').onclick=()=>tab(1);$('t2').onclick=()=>tab(2);
+function panel(){
+  $('pt').textContent=pts;$('br').style.width=Math.min(100,pts/10)+'%';
+  const f=Math.max(0,Math.ceil((1000-pts)/100));
+  $('falta').textContent=f===0?'¡Batido gratis desbloqueado!':'Te faltan '+f+' batidos';
+  $('premio').classList.toggle('hide',f!==0);$('canje').classList.toggle('hide',f!==0);
+}
+panel();
+$('canje').onclick=()=>{if(confirm('¿Confirmas el canje? Hazlo solo frente al cajero.')){pts=Math.max(0,pts-1000);wr('cyb_pts',pts);panel()}};
+$('reset').onclick=()=>{pts=0;used=[];wr('cyb_pts',0);wr('cyb_used',[]);$('msg').textContent='';panel()};
+const validos=Array.from({length:10},(_,i)=>'DEMO'+(i+1));
+$('val').onclick=()=>{
+  const m=$('msg');
+  if(pts>=1000){m.textContent='🎉 Ya tienes un batido gratis. Canjéalo antes de seguir jugando.';return}
+  m.textContent='';
+  $('cod').classList.add('hide');$('jg').classList.remove('hide');iniciar();
+};
+if(location.hash==='#jugar')tab(2);
+const banco=[
+{p:'VARIABLE',h:'Espacio en memoria donde guardas un dato que puede cambiar.'},
+{p:'BUCLE',h:'Estructura que repite un bloque de código varias veces.'},
+{p:'PYTHON',h:'Lenguaje de programación muy usado en IA y análisis de datos.'},
+{p:'CODIGO',h:'Conjunto de instrucciones escritas para que la computadora las ejecute.'},
+{p:'HTML',h:'Lenguaje de etiquetas para crear la estructura de una página web.'},
+{p:'ARRAY',h:'Lista ordenada que guarda varios valores en una sola variable.'},
+{p:'FUNCION',h:'Bloque de código reutilizable que realiza una tarea específica.'},
+{p:'BUG',h:'Error o fallo en un programa que hace que no funcione como debería.'}];
+let pal='',ok=[],vidas=5,act=false;
+function iniciar(){
+  const w=banco[Math.floor(Math.random()*banco.length)];
+  pal=w.p;$('pista').textContent=w.h;ok=[];vidas=3;act=true;
+  vd();dib();
+  const t=$('tec');t.innerHTML='';
+  for(const L of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){
+    const b=document.createElement('button');b.className='k2';b.textContent=L;b.dataset.l=L;
+    b.onclick=()=>intento(L,b);t.appendChild(b);
+  }
+}
+function vd(){$('vd').textContent='❤️'.repeat(vidas)+'🖤'.repeat(3-vidas)}
+function dib(){
+  const c=$('pal');c.innerHTML='';let done=true;
+  for(const L of pal){const d=document.createElement('div');d.className='l';if(ok.includes(L))d.textContent=L;else done=false;c.appendChild(d)}
+  if(done&&act){act=false;setTimeout(()=>{pts+=100;wr('cyb_pts',pts);panel();alert('🎉 ¡Excelente! La palabra era '+pal+'. Ganaste +100 puntos.');fin()},200)}
+}
+function intento(L,b){
+  if(!act||b.disabled)return;b.disabled=true;
+  if(pal.includes(L)){b.classList.add('ok');ok.push(L);dib()}
+  else{b.classList.add('no');vidas--;vd();if(vidas<=0){act=false;setTimeout(()=>{alert('😢 Te quedaste sin vidas. La palabra era: '+pal);fin()},200)}}
+}
+function fin(){act=false;$('jg').classList.add('hide');$('cod').classList.remove('hide')}
+document.addEventListener('keydown',e=>{
+  if(!act||e.ctrlKey||e.metaKey||e.altKey)return;
+  const L=e.key.toUpperCase();if(!/^[A-Z]$/.test(L))return;
+  const b=$('tec').querySelector('[data-l="'+L+'"]');if(b)intento(L,b);
+});
+</script>
+</body>
+</html>
