@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyberbatidos | Sabor Tropical & Código</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header-tropical">
+    <div class="header-contenido">
+      <h1>🌴 Cyberbatidos 🍍</h1>
+      <p>Fruta real • Energía natural • Sin azúcares añadidos</p>
+    </div>
+  </header>
+
+  <!-- Navegación de los 2 apartados -->
+  <nav class="tabs">
+    <button id="btn-tab-info" class="tab-btn active">🥭 Menú y Frutas</button>
+    <button id="btn-tab-juego" class="tab-btn">💻 Juega y Gana</button>
+  </nav>
+
+  <!-- APARTADO 1: MINI MENÚ E INFO DE FRUTAS -->
+  <main id="seccion-info" class="contenedor">
+    
+    <section class="banner-bienvenida">
+      <h2>¡Bienvenido a la experiencia Cyberbatidos!</h2>
+      <p>Cada vaso está hecho con fruta tropical fresca, frutos secos y miel pura. Escanea, aprende y acumula puntos para tu batido gratis.</p>
+    </section>
+
+    <h3 class="titulo-seccion">🍹 Nuestro Mini Menú (3 Sabores)</h3>
+    <div class="grid-responsive">
+      <div class="card-batido borde-mango">
+        <div class="card-header">
+          <h4>💪 Cyberstrong</h4>
+          <span class="badge badge-naranja">Energía</span>
+        </div>
+        <p class="ingredientes">Banano maduro, mantequilla de maní natural, avena en hojuelas, leche y un toque de miel.</p>
+        <p class="beneficio-clave"><strong>Ideal para:</strong> Recargar fuerzas y ganar masa muscular de forma limpia.</p>
+      </div>
+
+      <div class="card-batido borde-pina">
+        <div class="card-header">
+          <h4>🌿 Cybfit</h4>
+          <span class="badge badge-verde">Refrescante</span>
+        </div>
+        <p class="ingredientes">Piña dulce, espinaca fresca, manzana verde, jengibre y zumo de limón.</p>
+        <p class="beneficio-clave"><strong>Ideal para:</strong> Digestión ligera, hidratación y frescura total.</p>
+      </div>
+
+      <div class="card-batido borde-fresa">
+        <div class="card-header">
+          <h4>🍓 Cyberblin</h4>
+          <span class="badge badge-rosa">Antioxidante</span>
+        </div>
+        <p class="ingredientes">Fresa, mora silvestre, yogur natural sin azúcar y semillas de chía.</p>
+        <p class="beneficio-clave"><strong>Ideal para:</strong> Proteger tus defensas y disfrutar un sabor dulce natural.</p>
+      </div>
+    </div>
+
+    <h3 class="titulo-seccion">🍍 Poder de Nuestras Frutas Tropicales</h3>
+    <div class="grid-responsive">
+      <div class="card-fruta">
+        <h4>🍌 Banano</h4>
+        <p>Fuente natural de potasio y vitamina B6. Evita calambres y aporta energía inmediata sin azúcar refinada.</p>
+      </div>
+      <div class="card-fruta">
+        <h4>🍍 Piña y Limón</h4>
+        <p>Ricos en bromelina y vitamina C. Ayudan a desinflamar, mejorar la digestión y fortalecer el sistema inmune.</p>
+      </div>
+      <div class="card-fruta">
+        <h4>🍓 Frutos Rojos y Chía</h4>
+        <p>Cargados de antioxidantes y omega-3 que cuidan tu corazón y mantienen tu mente enfocada.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- APARTADO 2: JUEGO DE PALABRAS DE PROGRAMACIÓN Y PUNTOS -->
+  <main id="seccion-juego" class="contenedor oculto">
+    
+    <!-- Barra de progreso de 10 batidos -->
+    <div class="panel-puntos">
+      <div class="puntos-info">
+        <span>Tus Puntos: <strong id="puntos-totales">0</strong> / 1000</span>
+        <span id="batidos-restantes" class="texto-destacado">Te faltan 10 batidos</span>
+      </div>
+      <div class="barra-fondo">
+        <div id="barra-progreso" class="barra-relleno" style="width: 0%;"></div>
+      </div>
+      <p id="mensaje-premio" class="alerta-premio oculto">
+        🎉 ¡FELICIDADES! Llegaste a 1000 puntos. Muestra esta pantalla en caja para reclamar tu Cyberbatido GRATIS.
+      </p>
+    </div>
+
+    <!-- Validación de 1 juego por batido -->
+    <div id="caja-codigo" class="tarjeta-central">
+      <h3>🎟️ Activa el juego de tu batido</h3>
+      <p>Ingresa el código único de tu vaso o recibo. Cada victoria suma <strong>100 puntos</strong> (10 victorias = 1 batido gratis).</p>
+      
+      <div class="grupo-input">
+        <input type="text" id="input-codigo" placeholder="Ej: CYB101" maxlength="10" />
+        <button id="btn-validar" class="btn-tropical">Validar Código</button>
+      </div>
+      <p id="msg-codigo" class="mensaje-error"></p>
+      <small class="nota-prueba">Códigos de prueba: CYB101, CYB102, CYB103, CYB104, CYB105</small>
+    </div>
+
+    <!-- Tablero del Juego de Palabras de Programación -->
+    <div id="zona-juego" class="tarjeta-central oculto">
+      <div class="estado-partida">
+        <span>Vidas: <strong id="vidas-restantes">❤️❤️❤️❤️❤️</strong></span>
+        <span>Premio: <strong>+100 pts</strong></span>
+      </div>
+
+      <div class="caja-pista">
+        <span>💡 Pista de programación:</span>
+        <p id="texto-pista">Cargando pista...</p>
+      </div>
+
+      <!-- Aquí aparecen los guiones de la palabra -->
+      <div id="contenedor-palabra" class="palabra-oculta"></div>
+
+      <!-- Teclado virtual compatible con móvil y PC -->
+      <div id="teclado-virtual" class="teclado"></div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
